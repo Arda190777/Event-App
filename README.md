@@ -4,6 +4,8 @@
 
 Event Scout combines Ticketmaster Discovery API event data with a seeded SQLite catalogue. It demonstrates mobile navigation, HTTP/JSON integration, local persistence, account screens and event administration.
 
+[See the Event Scout walkthrough](https://arda-cetintav-portfolio.primlorikeet4.chatgpt.site/#event-scout)
+
 ## Features
 
 - Browse events and view venue, date, image and available price data.
@@ -34,6 +36,10 @@ flutter run --dart-define=TICKETMASTER_API_KEY=YOUR_DEVELOPMENT_KEY
 ```
 
 Keep actual keys out of committed files. Build-time client configuration is embedded in the app binary; a production integration needs appropriate provider restrictions and a server-side boundary.
+
+## Try the demo
+
+Register a local demo account and search the five sample events by name or venue. Open an event, compare example ticket prices and save a demo booking using fictional form details. The saved booking appears in My Tickets on the same device.
 
 ## Verify
 
